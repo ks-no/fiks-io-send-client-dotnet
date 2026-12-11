@@ -9,7 +9,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="KS.Fiks.IO.Crypto" Version="1.4.0" />
+      <PackageReference Include="KS.Fiks.IO.Crypto" Version="1.4.1" />
       <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
       <PackageReference Include="Serilog" Version="4.4.2" />
       <PackageReference Include="Serilog.Extensions.Logging" Version="11.0.1" />
